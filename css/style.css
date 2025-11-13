@@ -1,0 +1,64 @@
+/* Style du corps de la page */
+body {
+  background-color: #FFFFCC; /* Jaune clair */
+  font-family: Arial, sans-serif;
+}
+
+/* En-tête */
+header {
+  background-color: #00CCFF; /* Bleu turquoise */
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+/* Barre de navigation */
+nav {
+  background-color: #FF6699; /* Rose vif */
+  text-align: center;
+  padding: 5px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 10px;
+}
+
+/* Titres */
+h1 {
+  color: white;
+}
+
+h2 {
+  color: #0000FF; /* Bleu */
+}
+
+/* Sections */
+section {
+  background-color: #FFCC00; /* Jaune foncé */
+  border: 3px solid #33FF99; /* Vert clair */
+  margin: 10px;
+  padding: 10px;
+}
+
+/* Images */
+img {
+  width: 200px;
+  border: 2px solid #000000; /* Bordure noire simple */
+}
+
+/* Paragraphes */
+p {
+  background-color: #FFFFFF; /* Fond blanc */
+  color: #000000;
+  padding: 5px;
+}
+
+/* Pied de page */
+footer {
+  background-color: #33FF99; /* Vert clair */
+  text-align: center;
+  padding: 10px;
+  font-weight: bold;
+}
